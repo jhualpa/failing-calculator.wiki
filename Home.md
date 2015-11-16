@@ -39,17 +39,44 @@ An interested feature will be to include versioning too.
 
 ```
 {
-  "FirstName": "Javier",
-  "LastName": "Hualpa",
-  "Gender":"Male",
-  "Citizenship": ["Argentine", "Italian"],
-  "Languages": ["Spanish", "English", "Italian", "French"],
-  "Email": "fhualpa@msn.com",
-  "Interests": ["Running", "Suspension training", "Travelling"],
-  "TechnologySummary": {
-     "Languages": ["C#", "C++", "JavaScript", "PowerShell"],
-     "StorageEngines": ["SqlServer", "Redis", "MongoDb"],
-     "Frameworks": ["WebApi", "Moq", "FluentAssertions", "ASP.NET MVC", "WCF"]
-   }
+    "FirstName": "Javier",
+    "LastName": "Hualpa",
+    "Gender": "Male",
+    "Citizenship": [
+        "Argentine",
+        "Italian"
+    ],
+    "Languages": [
+        "Spanish",
+        "English",
+        "Italian",
+        "French"
+    ],
+    "Email": "fhualpa@msn.com",
+    "Interests": [
+        "Running",
+        "Suspension training",
+        "Travelling"
+    ],
+    "TechnologySummary": {
+        "Languages": [
+            "C#",
+            "C++",
+            "JavaScript",
+            "PowerShell"
+        ],
+        "StorageEngines": [
+            "SqlServer",
+            "Redis",
+            "MongoDb"
+        ],
+        "Frameworks": [
+            "WebApi",
+            "Moq",
+            "FluentAssertions",
+            "ASP.NET MVC",
+            "WCF"
+        ]
+    }
 }
 ```
