@@ -14,10 +14,12 @@ string example = "Hello world";
 string[] words;
 
 // with
+
 if (example != null)
 	words = ?.Split(' ');
 
 // with null conditional operator ?.
+
 words = example?.Split(' ');
 
 3. How would you track down a performance issue in production? Have you ever had to do this?
